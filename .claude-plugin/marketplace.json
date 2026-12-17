@@ -1,13 +1,13 @@
 {
-  "name": "agent-skills",
+  "name": "gitlab-references",
   "owner": {
     "name": "nidduzzi"
   },
   "plugins": [
     {
-      "name": "agent-skills",
+      "name": "gitlab-references",
       "source": "./",
-      "description": "General-purpose skills for coding agents."
+      "description": "Read every GitLab issue or MR before citing it; give each reference a one-sentence summary and a relation."
     }
   ]
 }

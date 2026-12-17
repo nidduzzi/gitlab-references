@@ -1,5 +1,5 @@
 {
-  "name": "agent-skills",
-  "description": "General-purpose skills for coding agents.",
+  "name": "gitlab-references",
+  "description": "Read every GitLab issue or MR before citing it; give each reference a one-sentence summary and a relation.",
   "version": "0.1.0"
 }
